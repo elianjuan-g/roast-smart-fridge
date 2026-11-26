@@ -1,0 +1,1 @@
+{"description":"One one-line roast of a smart fridge (make.fun bounty entry)","license":"MIT","main":"main.ts","name":"roast-smart-fridge","scripts":{"check":"node check.mjs","start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
